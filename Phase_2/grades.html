@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Grades</title>
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="grades.css">
+</head>
+<body>
+    <header>
+        <h1>Student Profile & Course Portal</h1>
+    </header>
+
+    <nav class="site-nav">
+        <div class="nav-inner">
+            <div class="brand">Student Portal</div>
+            <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+                <li><a href="grades.html">Grades</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <main class="grades-page">
+        <h1>My Grades</h1>
+        
+        <h2>Current Semester Grades</h2>
+        
+        <table border="1">
+            <caption>Semester 4 - Academic Performance</caption>
+            <thead>
+                <tr>
+                    <th>Course Code</th>
+                    <th>Course Name</th>
+                    <th>Credit Hours</th>
+                    <th>Mid Term</th>
+                    <th>Final Exam</th>
+                    <th>Assignment</th>
+                    <th>Final Grade</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td data-label="Course Code">WD-101</td>
+                    <td data-label="Course Name">Web Development Fundamentals</td>
+                    <td data-label="Credit Hours">4</td>
+                    <td data-label="Mid Term">85</td>
+                    <td data-label="Final Exam">90</td>
+                    <td data-label="Assignment">92</td>
+                    <td data-label="Final Grade">89</td>
+                    <td data-label="Status">A</td>
+                </tr>
+                <tr>
+                    <td data-label="Course Code">DSA-201</td>
+                    <td data-label="Course Name">Data Structures & Algorithms</td>
+                    <td data-label="Credit Hours">4</td>
+                    <td data-label="Mid Term">78</td>
+                    <td data-label="Final Exam">82</td>
+                    <td data-label="Assignment">80</td>
+                    <td data-label="Final Grade">80</td>
+                    <td data-label="Status">B+</td>
+                </tr>
+                <tr>
+                    <td data-label="Course Code">DBMS-150</td>
+                    <td data-label="Course Name">Database Management Systems</td>
+                    <td data-label="Credit Hours">3</td>
+                    <td data-label="Mid Term">88</td>
+                    <td data-label="Final Exam">86</td>
+                    <td data-label="Assignment">89</td>
+                    <td data-label="Final Grade">88</td>
+                    <td data-label="Status">A</td>
+                </tr>
+                <tr>
+                    <td data-label="Course Code">PY-102</td>
+                    <td data-label="Course Name">Python Programming</td>
+                    <td data-label="Credit Hours">4</td>
+                    <td data-label="Mid Term">92</td>
+                    <td data-label="Final Exam">94</td>
+                    <td data-label="Assignment">95</td>
+                    <td data-label="Final Grade">94</td>
+                    <td data-label="Status">A+</td>
+                </tr>
+                <tr>
+                    <td data-label="Course Code">COMM-105</td>
+                    <td data-label="Course Name">Technical Communication</td>
+                    <td data-label="Credit Hours">2</td>
+                    <td data-label="Mid Term">84</td>
+                    <td data-label="Final Exam">87</td>
+                    <td data-label="Assignment">85</td>
+                    <td data-label="Final Grade">85</td>
+                    <td data-label="Status">B+</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <th colspan="2">Total Credit Hours</th>
+                    <th data-label="Total Credit Hours">17</th>
+                    <th colspan="2">Current GPA</th>
+                    <th colspan="2" data-label="GPA">3.73</th>
+                    <th data-label="Status">Excellent</th>
+                </tr>
+            </tfoot>
+        </table>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Student Portal. All rights reserved.</p>
+    </footer>
+    <script src="js/nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Feedback</title>
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="feedback.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Profile & Course Portal</h1>
+    </header>
+
+    <nav class="site-nav">
+        <div class="nav-inner">
+            <div class="brand">Student Portal</div>
+            <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+                <li><a href="grades.html">Grades</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="feedback-page">
+
+        <h2>Student Feedback Form</h2>
+
+        <p>Please share your feedback to help us improve our courses.</p>
+
+        <form>
+
+            <fieldset>
+                <legend>Student Details</legend>
+
+                <label>Full Name:</label>
+                <input type="text" required>
+
+                <label>Email:</label>
+                <input type="email" required>
+
+                <label>Student ID:</label>
+                <input type="text" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Course Details</legend>
+
+                <label>Select Course:</label>
+
+                <select required>
+                    <option>Select Course</option>
+                    <option>HTML</option>
+                    <option>CSS</option>
+                    <option>JavaScript</option>
+                    <option>React</option>
+                </select>
+
+                <label>Course Rating:</label>
+
+                <div class="inline-options">
+                    <label><input type="radio" name="rating"> Excellent</label>
+                    <label><input type="radio" name="rating"> Good</label>
+                    <label><input type="radio" name="rating"> Average</label>
+                    <label><input type="radio" name="rating"> Poor</label>
+                </div>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Learning Experience</legend>
+
+                <label>What did you like?</label>
+
+                <div class="inline-options">
+                    <label><input type="checkbox"> Course Content</label>
+                    <label><input type="checkbox"> Trainer</label>
+                    <label><input type="checkbox"> Assignments</label>
+                    <label><input type="checkbox"> Practice Questions</label>
+                </div>
+
+                <label>Your Feedback:</label>
+
+                <textarea rows="5" cols="40" placeholder="Write your feedback here..."></textarea>
+
+            </fieldset>
+
+            <div class="form-actions">
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </div>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 Student Portal</p>
+    </footer>
+
+    <script src="js/nav.js"></script>
+</body>
+</html>

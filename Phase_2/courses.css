@@ -1,0 +1,12 @@
+/* Page: Courses - grid + cards */
+:root { --card-bg: #f8fafc; --accent: #1d4ed8; }
+
+.courses-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+.course-card { background: var(--card-bg); border: 1px solid #d1d5db; border-radius: 10px; padding: 16px; display: flex; flex-direction: column; box-shadow: 0 6px 18px rgba(15,23,42,0.06); }
+.course-card h3 { margin-top: 0; color: #0f172a; }
+.course-card .description { color: #475569; margin-bottom: 8px; }
+.course-card ul { padding-left: 18px; margin-top: 8px; color: #475569; }
+
+@media (max-width: 600px) {
+  .courses-grid { grid-template-columns: 1fr; }
+}

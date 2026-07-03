@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Feedback</title>
+</head>
+<body>
+
+    <header>
+        <h1>Student Profile & Course Portal</h1>
+    </header>
+
+    <nav>
+        <a href="home.html">Home</a> |
+        <a href="profile.html">Profile</a> |
+        <a href="courses.html">Courses</a> |
+        <a href="feedback.html">Feedback</a> |
+        <a href="grades.html">Grades</a> |
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+
+        <h2>Student Feedback Form</h2>
+
+        <p>Please share your feedback to help us improve our courses.</p>
+
+        <form>
+
+            <fieldset>
+                <legend>Student Details</legend>
+
+                <label>Full Name:</label><br>
+                <input type="text" required><br><br>
+
+                <label>Email:</label><br>
+                <input type="email" required><br><br>
+
+                <label>Student ID:</label><br>
+                <input type="text" required><br><br>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Course Details</legend>
+
+                <label>Select Course:</label><br>
+
+                <select required>
+                    <option>Select Course</option>
+                    <option>HTML</option>
+                    <option>CSS</option>
+                    <option>JavaScript</option>
+                    <option>React</option>
+                </select>
+
+                <br><br>
+
+                <label>Course Rating:</label><br>
+
+                <input type="radio" name="rating"> Excellent
+                <input type="radio" name="rating"> Good
+                <input type="radio" name="rating"> Average
+                <input type="radio" name="rating"> Poor
+
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Learning Experience</legend>
+
+                <label>What did you like?</label><br>
+
+                <input type="checkbox"> Course Content<br>
+                <input type="checkbox"> Trainer<br>
+                <input type="checkbox"> Assignments<br>
+                <input type="checkbox"> Practice Questions<br><br>
+
+                <label>Your Feedback:</label><br>
+
+                <textarea rows="5" cols="40" placeholder="Write your feedback here..."></textarea>
+
+            </fieldset>
+
+            <br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 Student Portal</p>
+    </footer>
+
+</body>
+</html>

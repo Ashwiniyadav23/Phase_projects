@@ -1,0 +1,15 @@
+/* Page: Grades (table styling) */
+:root { --accent: #1d4ed8; }
+
+.grades-page table { width: 100%; border-collapse: collapse; box-shadow: 0 6px 18px rgba(15,23,42,0.06); }
+.grades-page th, .grades-page td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+.grades-page th { background: #1e3a8a; color:#fff; }
+.grades-page tbody tr:nth-child(even) { background: #f8fafc; }
+.grades-page caption { font-weight: 700; margin-bottom: 10px; text-align: left; }
+
+@media (max-width: 700px) {
+  .grades-page table, .grades-page thead, .grades-page tbody, .grades-page th, .grades-page td, .grades-page tr { display: block; }
+  .grades-page tr { margin-bottom: 12px; }
+  .grades-page td { text-align: right; padding-left: 50%; position: relative; }
+  .grades-page td::before { content: attr(data-label); position: absolute; left: 12px; width: 45%; text-align: left; font-weight: 700; }
+}

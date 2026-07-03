@@ -1,0 +1,13 @@
+/* Page: Feedback (form styles) */
+:root { --accent: #1d4ed8; }
+
+.feedback-page form { max-width: 760px; margin: 0 auto; padding: 18px; background: #f8fafc; border: 1px solid #d1d5db; border-radius: 10px; }
+.feedback-page fieldset { border: 1px solid #d1d5db; padding: 12px; border-radius: 8px; margin-bottom: 12px; }
+.feedback-page label { display: block; margin-bottom: 6px; font-weight: 700; }
+.feedback-page input[type="text"], .feedback-page input[type="email"], .feedback-page select, .feedback-page textarea { width: 100%; padding: 10px; border: 1px solid #9ca3af; border-radius: 8px; margin-bottom: 10px; }
+.feedback-page .inline-options { display:flex; gap: 10px; flex-wrap: wrap; }
+.feedback-page .form-actions { display:flex; gap: 10px; }
+.feedback-page button { background: var(--accent); color: #fff; border: none; padding: 10px 14px; border-radius: 8px; font-weight: 700; cursor: pointer; }
+.feedback-page button[type="reset"] { background: #6b7280; }
+
+@media (max-width: 600px) { .feedback-page .form-actions { flex-direction: column; } }

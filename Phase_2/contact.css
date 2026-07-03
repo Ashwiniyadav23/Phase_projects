@@ -1,0 +1,8 @@
+/* Page: Contact */
+:root { --accent: #1d4ed8; }
+
+.contact-page p { margin-bottom: 12px; color: #475569; }
+.contact-page a { color: var(--accent); font-weight: 700; }
+.contact-page h2 { margin-top: 18px; }
+
+@media (max-width: 600px) { .contact-page { padding: 0 8px; } }
